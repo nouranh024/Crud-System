@@ -3,6 +3,7 @@ let prices = ["500 $", "600 $", "700 $", "800 $"];
 let qty = ["6 in stock", "9 in stock", "15 in stock", "18 in stock"];
 
 function Showphones() {
+  console.clear(),
   console.table(phones);
   console.table(prices);
   console.table(qty);
@@ -15,9 +16,7 @@ function Addphonenew() {
   prices.push(newphoneprice + " $");
   let newphoneqty = +prompt("please Enter your New Phone stock quantity");
   qty.push(newphoneqty + " in stock");
-  console.table(phones);
-  console.table(prices);
-  console.table(qty);
+
   Showphones();
 }
 
@@ -29,19 +28,15 @@ function Updatephone() {
   prices.splice(phoneindex, 1, updatephoneprice + " $");
   let updatephoneqty = +prompt("please Enter your Current Quantity");
   qty.splice(phoneindex, 1, updatephoneqty + " in stock");
-  console.table(phones);
-  console.table(prices);
-  console.table(qty);
+
   Showphones();
 }
 
 function Deletephone() {
   let phoneindex = +prompt("please Enter your Phone index to Delete");
-  phones.splice(phoneindex, 1 );
+  phones.splice(phoneindex, 1);
   prices.splice(phoneindex, 1);
   qty.splice(phoneindex, 1);
-  console.table(phones);
-  console.table(prices);
-  console.table(qty);
+
   Showphones();
 }
